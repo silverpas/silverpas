@@ -1,4 +1,4 @@
-# Hi, I'm Silvia 👋
+# Hi, I'm Silvia
 
 I recently completed a double MSc in Computer Engineering and Data Science between **Politecnico di Milano** and **KTH Royal Institute of Technology**, and I'm now based in Stockholm.
 
